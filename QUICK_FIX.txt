@@ -1,0 +1,38 @@
+═══════════════════════════════════════════════════════════════
+⚡ QUICK FIX - DATABASE ERROR
+═══════════════════════════════════════════════════════════════
+
+ERROR ANDA:
+❌ Table 'basicskill_db.users' doesn't exist
+
+SOLUSI CEPAT (5 MENIT):
+
+1. Buka XAMPP → Start Apache & MySQL (harus HIJAU)
+
+2. Buka browser → http://localhost/phpmyadmin
+
+3. Klik tab "SQL" di atas
+
+4. Buka file: SETUP_DATABASE_LENGKAP.sql dengan Notepad
+
+5. Copy SEMUA isi file (Ctrl+A, Ctrl+C)
+
+6. Paste ke kotak SQL di phpMyAdmin (Ctrl+V)
+
+7. Klik tombol "Go"
+
+8. Tunggu sampai selesai
+
+9. Test: http://localhost/BasicSkill-app/api/test_connection.php
+
+10. Login dengan:
+    Email: budi@gmail.com
+    Password: admin123
+
+═══════════════════════════════════════════════════════════════
+
+JIKA MASIH ERROR:
+→ Baca file: INSTRUKSI_PERBAIKAN_DATABASE.txt (lengkap)
+→ Atau: CARA_FIX_DATABASE.md (dengan gambar)
+
+═══════════════════════════════════════════════════════════════
